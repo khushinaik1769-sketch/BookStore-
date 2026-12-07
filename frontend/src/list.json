@@ -1,0 +1,74 @@
+[
+  {
+    "id": 1,
+    "name": "Atomic Habits",
+    "title": "Build good habits and break bad ones with practical strategies.",
+    "price": "FREE",
+    "category": "Free",
+    "image": "https://www.irustima.com/wp-content/uploads/2025/01/atomic-habits-james-clear-irustima.jpg"
+  },
+  {
+    "id": 2,
+    "name": "The Alchemist",
+    "title": "A young shepherd follows his dreams to discover his destiny.",
+    "price": "FREE",
+    "category": "Free",
+    "image": "https://instamart-media-assets.swiggy.com/swiggy/image/upload/fl_lossy,f_auto,q_auto,h_600/NI_CATALOG/IMAGES/CIW/2026/4/23/76da8951-aeb8-47c0-a8a9-43f770d9c584_467920.jpg"
+  },
+  {
+    "id": 3,
+    "name": "Rich Dad Poor Dad",
+    "title": "Learn financial education and wealth-building principles.",
+    "price": "FREE",
+    "category": "Free",
+    "image": "https://tiimg.tistatic.com/fp/2/010/225/rich-dad-poor-dad-novel-books-163.jpg"
+  },
+  {
+    "id": 4,
+    "name": "Think and Grow Rich",
+    "title": "Classic success principles for achieving personal goals.",
+    "price": "FREE",
+    "category": "Free",
+    "image": "https://www.eourmart.com/cdn/shop/products/Think_GrowRich1.png?v=1662547886"
+  },
+  {
+    "id": 5,
+    "name": "The Psychology of Money",
+    "title": "Understand how emotions influence financial decisions.",
+    "price": "FREE",
+    "category": "Free",
+    "image": "https://miro.medium.com/1*8PiGSwXDQKcRTP_VFp8z1w.jpeg"
+  },
+  {
+    "id": 6,
+    "name": "Ikigai",
+    "title": "Discover the Japanese secret to a long and happy life.",
+    "price": "FREE",
+    "category": "Free",
+    "image": "https://gyaanstore.com/cdn/shop/products/71YPkVyl_DL_90f053b0-c984-45a9-bca2-bb3f95bde3ff.jpg?v=1757612357&width=1200"
+  },
+  {
+    "id": 7,
+    "name": "Deep Work",
+    "title": "Focus without distraction in a busy world.",
+    "price": "FREE",
+    "category": "Free",
+    "image": "https://images.meesho.com/images/products/777853290/rucrb_512.jpg"
+  },
+  {
+    "id": 8,
+    "name": "The Power of Now",
+    "title": "A guide to living in the present moment.",
+    "price": "FREE",
+    "category": "Free",
+    "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSlmbem3ZiWBP_UAWrVie0KnSmI0lw6rAA34P5qIJ8Joqn_AEJl3MBEfJE&s=10"
+  },
+  {
+    "id": 9,
+    "name": "Harry Potter and the Philosopher's Stone",
+    "title": "The magical beginning of Harry Potter's adventure.",
+    "price": "FREE",
+    "category": "Free",
+    "image": "https://www.crossword.in/cdn/shop/products/crosswordonline-books-default-title-harry-potter-and-the-philosopher-s-stone-j-k-rowling-40421717704921.jpg?v=1775121176"
+  }
+]
